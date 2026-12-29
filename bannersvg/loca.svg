@@ -1,31 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40">
-  <defs>
-    <style>
-      .text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; fill: #fff; font-weight: 600; }
-      .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1px; rx: 6; }
-      .clock-face { stroke: #64b0ff; stroke-width: 2px; fill: none; }
-      .clock-hand { stroke: #64b0ff; stroke-width: 2px; stroke-linecap: round; }
-      
-      /* Animasi Detak Jam */
-      @keyframes tick {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
-      }
-      .hand-anim {
-        transform-origin: 20px 20px;
-        /* steps(60) membuat gerakannya patah-patah seperti detik */
-        animation: tick 60s steps(60) infinite; 
-      }
-    </style>
-  </defs>
-  
-  <rect width="158" height="38" x="1" y="1" class="bg" />
-  
-  <circle cx="20" cy="20" r="8" class="clock-face" />
-  <g class="hand-anim">
-     <line x1="20" y1="20" x2="20" y2="14" class="clock-hand" />
-  </g>
-  <circle cx="20" cy="20" r="1.5" fill="#64b0ff"/> 
-  
-  <text x="38" y="24" class="text">Working on Project</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="207" height="40" viewBox="0 0 207 40" role="img" aria-label="Working on a project"><title>Working on a project</title><defs><linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0.000" stop-color="#05122f" stop-opacity="1"/><stop offset="0.250" stop-color="#102962" stop-opacity="1"/><stop offset="0.500" stop-color="#2257a1" stop-opacity="1"/><stop offset="0.750" stop-color="#5f9edc" stop-opacity="1"/><stop offset="1.000" stop-color="#ffc5af" stop-opacity="1"/></linearGradient><linearGradient id="lake" x1="0" x2="0" y1="0" y2="1"><stop offset="0.000" stop-color="#6396d0" stop-opacity="1"/><stop offset="0.250" stop-color="#214e8c" stop-opacity="1"/><stop offset="0.500" stop-color="#133369" stop-opacity="1"/><stop offset="0.750" stop-color="#0a2048" stop-opacity="1"/><stop offset="1.000" stop-color="#050f2c" stop-opacity="1"/></linearGradient><linearGradient id="sun" x1="0" x2="0" y1="0" y2="1"><stop offset="0.000" stop-color="#fff8da" stop-opacity="1"/><stop offset="0.500" stop-color="#ffe6c5" stop-opacity="1"/><stop offset="1.000" stop-color="#ffb495" stop-opacity="1"/></linearGradient><radialGradient id="gold" ><stop offset="0.000" stop-color="#fff6dd" stop-opacity="0.98"/><stop offset="0.333" stop-color="#ff9871" stop-opacity="0.54"/><stop offset="0.667" stop-color="#ff7059" stop-opacity="0.15"/><stop offset="1.000" stop-color="#ff7756" stop-opacity="0"/></radialGradient><radialGradient id="mist" ><stop offset="0.000" stop-color="#c7f8ff" stop-opacity="0.78"/><stop offset="0.500" stop-color="#91d6ff" stop-opacity="0.35"/><stop offset="1.000" stop-color="#61b8ff" stop-opacity="0"/></radialGradient><linearGradient id="sea" x1="0" x2="0" y1="0" y2="1"><stop offset="0.000" stop-color="#365784" stop-opacity="1"/><stop offset="0.500" stop-color="#122754" stop-opacity="1"/><stop offset="1.000" stop-color="#091630" stop-opacity="1"/></linearGradient><style>
+@keyframes gleam{0%,100%{opacity:.3}50%{opacity:1}}
+@keyframes floe{0%,100%{transform:translateX(-3px);opacity:.38}50%{transform:translateX(3px);opacity:.92}}
+@keyframes powder{from{transform:translate(0,-84px)}to{transform:translate(-32px,0)}}
+@keyframes vapour{0%,100%{transform:translateX(-9px)}50%{transform:translateX(10px)}}
+@keyframes comet{0%,72%{opacity:0;transform:translate(0,0)}74%{opacity:.9}80%,100%{opacity:0;transform:translate(-109px,37px)}}
+@keyframes rest{0%,100%{opacity:.7}50%{opacity:1}}
+.shine{animation:gleam 4s ease-in-out infinite}
+.ripple{animation:floe 6s ease-in-out infinite}
+.drift{animation:vapour 24s ease-in-out infinite}
+.dust{animation:powder 6s linear infinite}
+.tail{animation:comet 12s linear infinite}
+.lamp{animation:rest 3s ease-in-out infinite}
+
+@keyframes driftup{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes swim{0%{transform:translate(-60px,0)}48%{transform:translate(410px,-4px)}100%{transform:translate(880px,0)}}
+@keyframes dash{0%,100%{opacity:.35}50%{opacity:.92}}
+@keyframes glint{0%,77%{transform:translateX(-150px)}96%,100%{transform:translateX(490px)}}
+@keyframes focus{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,-2px)}}
+.bob{animation:driftup 4s ease-in-out infinite}.scan{animation:glint 10s linear infinite}.swim{animation:swim 24s linear infinite}.focus{animation:focus 4s ease-in-out infinite}.dash{animation:dash 4s ease-in-out infinite}
+
+@keyframes dzBlink{0%,12%,16.6%,60.5%,65%,100%{transform:scaleY(1)}13.8%,14.8%,62.3%,63.5%{transform:scaleY(.1)}}
+@keyframes dzFish{0%,100%{transform:translateY(0)}30%,76%{transform:translateY(-1px)}54%{transform:translateY(.15px)}}
+@keyframes dzFin{0%,40%,66%,100%{transform:rotate(0)}21%,77%{transform:rotate(12deg)}31%,85%{transform:rotate(-10deg)}}
+@keyframes dzTilt{0%,12%,73%,100%{transform:rotate(0)}33%,53%{transform:rotate(-3deg)}}
+@keyframes dzPin{0%,100%,25%,60%{transform:rotate(0)}39%{transform:rotate(24deg)}}
+.dz-eyes{transform-origin:36px 27px;animation:dzBlink 6s ease-in-out infinite}
+.dz-fish{animation:dzFish 6s ease-in-out infinite}
+.dz-fin{transform-origin:20px 47px;animation:dzFin 6s ease-in-out infinite}
+.dz-head{transform-origin:36px 38px;animation:dzTilt 6s ease-in-out infinite}
+.dz-pin{transform-origin:51px 15px;animation:dzPin 6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<rect x=".65" y=".65" width="205.7" height="38.7" rx="9" stroke-width="1.3" stroke="#2a4267" fill="#0c192f"/><g transform="translate(15 13) scale(1)"><g class="dash" style="animation-delay:-0s"><g shape-rendering="crispEdges"><path fill="#7de3cc" d="M10 0h2v2h-2Z"/><path fill="#7de3cc" d="M4 2h2v2h-2Z"/><path fill="#7de3cc" d="M10 2h2v2h-2Z"/><path fill="#7de3cc" d="M12 2h2v2h-2Z"/><path fill="#7de3cc" d="M2 4h2v2h-2Z"/><path fill="#7de3cc" d="M10 4h2v2h-2Z"/><path fill="#7de3cc" d="M14 4h2v2h-2Z"/><path fill="#7de3cc" d="M0 6h2v2h-2Z"/><path fill="#7de3cc" d="M8 6h2v2h-2Z"/><path fill="#7de3cc" d="M16 6h2v2h-2Z"/><path fill="#7de3cc" d="M2 8h2v2h-2Z"/><path fill="#7de3cc" d="M8 8h2v2h-2Z"/><path fill="#7de3cc" d="M14 8h2v2h-2Z"/><path fill="#7de3cc" d="M4 10h2v2h-2Z"/><path fill="#7de3cc" d="M8 10h2v2h-2Z"/><path fill="#7de3cc" d="M12 10h2v2h-2Z"/><path fill="#7de3cc" d="M6 12h2v2h-2Z"/></g></g></g><text x="47" y="25.5" fill="#e6effe" font-size="15" font-family="Segoe UI,Arial,sans-serif" font-weight="600" text-anchor="start" letter-spacing="0">Working on a project</text></svg>
